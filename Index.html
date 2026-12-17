@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <base target="_top">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--cream:#fffaf5;--paper:#fffdfb;--pink:#e7b8c3;--pink2:#f7e5e8;--lav:#d9cce5;--lav2:#f0eaf5;--gold:#c6a16a;--ink:#76556d;--muted:#987f8d;--line:#f0d9d2;--shadow:0 14px 38px #9d71831b}
+    *{box-sizing:border-box} body{margin:0;background:radial-gradient(ellipse at 8% 8%,#f4e3ec 0,transparent 28%),radial-gradient(ellipse at 94% 92%,#eee5f4 0,transparent 30%),var(--cream);color:var(--ink);font-family:"IBM Plex Sans Arabic",sans-serif;min-height:100vh}
+    .wrap{max-width:1050px;margin:auto;padding:34px 22px 55px}.top{text-align:center;padding:24px 0 28px}.orn{color:var(--gold);font-size:27px;letter-spacing:12px}.eyebrow{color:#b18b9f;font-size:13px;letter-spacing:1px}.title{font-family:Amiri,serif;font-size:clamp(38px,7vw,62px);line-height:1.25;margin:8px 0;color:#815e78}.subtitle{font-size:16px;color:var(--muted);margin:0}.heart{color:#d99bad}
+    .divider{display:flex;align-items:center;gap:16px;max-width:520px;margin:26px auto 30px;color:var(--gold)}.divider:before,.divider:after{content:"";height:1px;background:#d8bb91;flex:1}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#ffffffb8;border:1px solid var(--line);border-radius:28px;padding:28px 22px 25px;text-align:center;box-shadow:var(--shadow);backdrop-filter:blur(8px);transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px #9d718329}.ico{font-size:43px;margin-bottom:10px}.card h2{font-family:Amiri,serif;font-size:29px;margin:0 0 6px}.card p{font-size:14px;color:var(--muted);min-height:42px;margin:0 0 19px}.btn{border:0;border-radius:30px;padding:13px 24px;font:600 15px inherit;font-family:inherit;cursor:pointer;background:linear-gradient(100deg,#d9a7b5,#bd9abf);color:white;width:100%;box-shadow:0 6px 14px #c38fa32c}.btn.gold{background:linear-gradient(100deg,#d7b787,#bd9a69)}.btn.lav{background:linear-gradient(100deg,#cbb9dc,#ad93bd)}.btn:disabled{opacity:.55;cursor:wait}
+    .panel{display:none;max-width:720px;margin:0 auto;background:#fffdfbf2;border:1px solid var(--line);border-radius:28px;padding:28px;box-shadow:var(--shadow)}.panel.show{display:block}.panel h2{font-family:Amiri,serif;font-size:31px;margin:0 0 6px}.hint{color:var(--muted);font-size:14px;margin:0 0 20px}.field{margin:14px 0}.field label{display:block;font-size:14px;margin-bottom:7px}.field input,.field textarea{width:100%;border:1px solid #ead7d9;border-radius:15px;background:#fff;padding:13px 14px;font:inherit;color:var(--ink);outline:none}.field input:focus,.field textarea:focus{border-color:#c7a7c9;box-shadow:0 0 0 3px #e9ddec66}.field textarea{min-height:150px;resize:vertical}.actions{display:flex;gap:10px;margin-top:18px}.actions .btn{flex:1}.secondary{background:#f4edf2;color:#8d6b82;box-shadow:none}.back{border:0;background:none;color:#a17d91;font:inherit;cursor:pointer;margin-bottom:12px}.msg{padding:14px 16px;border-radius:15px;background:#f6edf4;color:#80617b;margin:12px 0;display:none}.msg.show{display:block}.list{display:grid;gap:12px;margin-top:18px}.item{border:1px solid var(--line);border-radius:18px;padding:16px;background:#fff}.item .meta{font-size:12px;color:#a38b98;margin-bottom:8px}.item .body{white-space:pre-wrap;line-height:1.8;color:#72576c}.item .item-actions{display:flex;gap:8px;margin-top:13px}.small{width:auto;padding:8px 14px;font-size:13px}.status{display:inline-block;padding:3px 9px;border-radius:20px;background:#f8edf0;color:#ad7589;margin-right:8px}.empty{text-align:center;color:#a18b98;padding:35px 10px}.foot{text-align:center;color:#b49eaa;font-family:Amiri,serif;font-size:21px;margin-top:35px}
+    @media(max-width:720px){.cards{grid-template-columns:1fr;max-width:420px;margin:auto}.card{padding:22px}.card p{min-height:0}.wrap{padding:18px 15px 35px}.panel{padding:21px}.top{padding-top:18px}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="orn">✧ ❀ ✧</div>
+    <div class="eyebrow">مبادرة محبة وامتنان</div>
+    <h1 class="title">أثر طيب <span class="heart">♡</span></h1>
+    <p class="subtitle">كلمات صغيرة، وأثر يبقى طويلًا</p>
+    <div class="divider">❀</div>
+  </header>
+
+  <main id="home">
+    <section class="cards">
+      <article class="card"><div class="ico">✉️</div><h2>للطالبات</h2><p>شاركي بكلمة شكر أو ذكرى جميلة، بكل محبة.</p><button class="btn lav" onclick="showPanel('student')">إرسال مشاركة</button></article>
+      <article class="card"><div class="ico">🎓</div><h2>للمعلمة</h2><p>مساحة خاصة لقراءة الرسائل التي تم اعتمادها.</p><button class="btn" onclick="showPanel('teacher')">دخول المعلمة</button></article>
+      <article class="card"><div class="ico">♕</div><h2>للمشرفة</h2><p>راجعي المشاركات واختاري ما يصل إلى المعلمة.</p><button class="btn gold" onclick="showPanel('admin')">دخول المشرفة</button></article>
+    </section>
+  </main>
+
+  <section id="student" class="panel">
+    <button class="back" onclick="goHome()">← العودة</button><h2>رسالتك تصنع فرقًا <span class="heart">♡</span></h2><p class="hint">اكتبي ما تحبين قوله لمعلمتك. لن تظهر مشاركتك للطالبات الأخريات.</p>
+    <div class="field"><label>اسمك (اختياري)</label><input id="studentName" maxlength="60" placeholder="اتركي بصمتك أو شاركي دون اسم"></div>
+    <div class="field"><label>رسالتك</label><textarea id="studentMessage" maxlength="1500" placeholder="إلى معلمتنا العزيزة..."></textarea></div>
+    <div id="studentNotice" class="msg"></div><button class="btn lav" id="sendBtn" onclick="sendMessage()">إرسال الرسالة</button>
+  </section>
+
+  <section id="teacher" class="panel">
+    <button class="back" onclick="goHome()">← العودة</button><h2>أهلًا بمعلمتنا</h2><p class="hint">أدخلي كلمة المرور لقراءة الرسائل المعتمدة.</p>
+    <div class="field"><label>كلمة المرور</label><input id="teacherPassword" type="password" autocomplete="current-password" placeholder="كلمة المرور"></div>
+    <div id="teacherNotice" class="msg"></div><button class="btn" onclick="signIn('teacher')">دخول</button>
+    <div id="teacherContent"></div>
+  </section>
+
+  <section id="admin" class="panel">
+    <button class="back" onclick="goHome()">← العودة</button><h2>لوحة المشرفة</h2><p class="hint">راجعي الرسائل قبل اعتمادها للمعلمة.</p>
+    <div class="field"><label>كلمة مرور المشرفة</label><input id="adminPassword" type="password" autocomplete="current-password" placeholder="كلمة المرور"></div>
+    <div id="adminNotice" class="msg"></div><button class="btn gold" onclick="signIn('admin')">دخول</button>
+    <div id="adminContent"></div>
+  </section>
+  <footer class="foot">معًا نترك أثرًا جميلًا <span class="heart">♡</span></footer>
+</div>
+<script>
+let activeToken = '';
+let activeRole = '';
+const $ = id => document.getElementById(id);
+function showPanel(id){$('home').style.display='none';document.querySelectorAll('.panel').forEach(p=>p.classList.remove('show'));$(id).classList.add('show');}
+function goHome(){document.querySelectorAll('.panel').forEach(p=>p.classList.remove('show'));$('home').style.display='block';}
+function notice(id,text){const el=$(id);el.textContent=text;el.classList.add('show');}
+function clearNotice(id){const el=$(id);el.textContent='';el.classList.remove('show');}
+function sendMessage(){
+  const name=$('studentName').value.trim(), message=$('studentMessage').value.trim();
+  clearNotice('studentNotice');
+  if(message.length<2){notice('studentNotice','اكتبي رسالتك قبل الإرسال.');return;}
+  $('sendBtn').disabled=true;
+  google.script.run.withSuccessHandler(()=>{
+    $('studentName').value='';$('studentMessage').value='';
+    notice('studentNotice','تم إرسال رسالتك بنجاح، شكرًا لمشاركتك! ♡');
+    $('sendBtn').disabled=false;
+  }).withFailureHandler(e=>{notice('studentNotice',e.message||'تعذر إرسال الرسالة. حاولي مرة أخرى.');$('sendBtn').disabled=false;}).submitMessage(name,message);
+}
+function signIn(role){
+  const field=role==='admin'?'adminPassword':'teacherPassword';
+  const noticeId=role==='admin'?'adminNotice':'teacherNotice';
+  clearNotice(noticeId);
+  google.script.run.withSuccessHandler(res=>{
+    activeToken=res.token;activeRole=res.role;
+    $(role+'Content').innerHTML='';
+    loadMessages();
+  }).withFailureHandler(e=>notice(noticeId,e.message||'تعذر تسجيل الدخول.')) .login(role,$(field).value);
+}
+function loadMessages(){
+  google.script.run.withSuccessHandler(res=>{
+    const target=$(res.role+'Content');target.innerHTML='';
+    const heading=document.createElement('h2');heading.textContent=res.role==='admin'?'صندوق المشاركات':'رسائل بمحبة';target.appendChild(heading);
+    if(res.role==='admin'){
+      const p=document.createElement('p');p.className='hint';p.textContent='لا تصل الرسالة للمعلمة إلا بعد اعتمادك لها.';target.appendChild(p);
+    }
+    const list=document.createElement('div');list.className='list';
+    if(!res.messages.length){const empty=document.createElement('div');empty.className='empty';empty.textContent='لا توجد رسائل هنا حتى الآن ♡';list.appendChild(empty);}
+    res.messages.forEach(m=>{
+      const item=document.createElement('article');item.className='item';
+      const meta=document.createElement('div');meta.className='meta';meta.textContent=(m.name||'مشاركة دون اسم')+' • '+(m.status==='approved'?'معتمدة':'بانتظار المراجعة');
+      const body=document.createElement('div');body.className='body';body.textContent=m.message;
+      item.append(meta,body);
+      if(res.role==='admin'&&m.status==='pending'){
+        const actions=document.createElement('div');actions.className='item-actions';
+        const approve=document.createElement('button');approve.className='btn small lav';approve.textContent='اعتماد وإرسال';
+        approve.onclick=()=>moderate(m.id,'approved');
+        const del=document.createElement('button');del.className='btn small secondary';del.textContent='حذف';
+        del.onclick=()=>moderate(m.id,'deleted');
+        actions.append(approve,del);item.appendChild(actions);
+      } else if(res.role==='admin'&&m.status==='approved'){
+        const del=document.createElement('button');del.className='btn small secondary';del.textContent='حذف';del.onclick=()=>moderate(m.id,'deleted');item.appendChild(del);
+      }
+      list.appendChild(item);
+    });
+    target.appendChild(list);
+    const logout=document.createElement('button');logout.className='btn secondary';logout.style.marginTop='18px';logout.textContent='تسجيل الخروج';logout.onclick=signOut;target.appendChild(logout);
+  }).withFailureHandler(e=>{notice(activeRole+'Notice',e.message||'انتهت الجلسة. سجّلي الدخول مجددًا.');}).getMessages(activeToken);
+}
+function moderate(id,action){
+  google.script.run.withSuccessHandler(loadMessages).withFailureHandler(e=>alert(e.message||'تعذر تنفيذ الإجراء.')).moderateMessage(activeToken,id,action);
+}
+function signOut(){
+  const token=activeToken;activeToken='';activeRole='';
+  google.script.run.withSuccessHandler(()=>{ $('adminContent').innerHTML='';$('teacherContent').innerHTML='';$('adminPassword').value='';$('teacherPassword').value='';goHome();}).logout(token);
+}
+</script>
+</body>
+</html>
